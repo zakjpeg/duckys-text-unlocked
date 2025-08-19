@@ -1,0 +1,15 @@
+INSTALLATION STEPS
+
+Windows:
+
+1. Double click "enable-duckys-plugin.reg"
+	- Accept prompts to enable experimental Adobe Premiere features
+
+2. Locate your Premiere Pro 2025 folder
+	- Navigate to /CEP/extensions
+
+3. Drag and Drop "Duckys Text" folder into extensions folder
+
+4. Open Premiere Pro 2025, navigate to Window > Extensions > Duckys Text
+
+5. If required, enter license key to activate
