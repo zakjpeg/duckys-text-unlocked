@@ -1,0 +1,283 @@
+/*************************************************************************
+* ADOBE CONFIDENTIAL
+* ___________________
+*
+* Copyright 2014 Adobe
+* All Rights Reserved.
+*
+* NOTICE: Adobe permits you to use, modify, and distribute this file in
+* accordance with the terms of the Adobe license agreement accompanying
+* it. If you have received this file from a source other than Adobe,
+* then your use, modification, or distribution of it requires the prior
+* written permission of Adobe. 
+**************************************************************************/
+
+* {
+	font-family: "LucidaGrande", sans-serif;
+}
+
+p {
+	font-family: Arial, Helvetica, sans-serif;
+	text-align:center;
+	color: rgb(0, 0, 0);
+	font-weight: bold;
+}
+
+a {
+        color: #8080ff;
+}
+
+button
+{
+	font-size:12px;
+	border:1px solid;
+	height:20px;
+}
+
+input[type=text]
+{
+	height:12px;
+}
+
+.block__background {
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	filter: blur(20px);
+	z-index: 2;
+}
+
+.black__background {
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	background-color: black;
+
+}
+
+.license__icon {
+	height: 50px;
+}
+
+.ducky__pfp {
+	height: 55px;
+}
+
+.license__screen {
+	border: 1px rgba(255, 255, 255, 0.158) solid;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 80svw;
+	background-color: rgba(0, 0, 0, 0.507);
+	color: white;
+	z-index: 99;
+	padding: 2rem;
+	border-radius: 17px;
+}
+
+#license__prompt {
+	font-size: 1rem;
+	height: 20px;
+}
+
+.enter__button {
+	background-color: black;
+	color: white;
+	border-radius: 3px;
+}
+
+.title {
+	font-size: 1.6rem;
+	margin-bottom: 3px;
+}
+.subtitle {
+	font-size: 1rem;
+	margin-bottom: 1rem;
+	margin-top: 0.5rem;
+	font-style: italic;
+	color: rgb(182, 182, 182);
+}
+
+  .loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+	background-color: rgba(0, 0, 0, 0.645);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+  }
+
+  .spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #ccc;
+    border-top: 5px solid #007bff;
+    border-radius: 50%;
+    animation: spin 1.5s linear infinite;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+#content {
+	margin-right:auto;
+	margin-left:auto;
+	vertical-align:middle;
+	width:100%;
+}
+
+#content ul {
+	padding:0px;
+}
+
+#content ul li {
+	margin:3px 0px 3px 0px;
+}
+
+.everything__container {
+	display: flex;
+	flex-direction: column;
+}
+
+.button__container {
+	display: flex;
+	flex-direction: row;
+	flex-wrap:wrap;
+}
+
+
+.color__button, .effect__button {
+	width: 30px;
+	height: 30px;
+	border-radius: 5px;
+	background-color: transparent;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+
+
+#colorPicker {
+	display: none;
+}
+
+.effect__button {
+	/* border: 1px solid gray;*/
+	margin-bottom: 4px;
+	border: 0;
+}
+
+.effect__button:hover {
+	filter:brightness(1.2);
+	background-color: rgb(35, 35, 35);
+}
+
+.color__button:hover {
+	filter:brightness(0.8);
+}
+
+.image__button {
+	background-color: white;
+	width:45px;
+	height:45px;
+	border-radius:5px;
+}
+
+.img__button__contents {
+	width: 50px;
+	height:50px;
+
+}
+
+#btn__rainbow {
+background-image: radial-gradient(
+  circle at top left,
+  #ff0000 10%,    /* pure red */
+  #ffff00 35%,   /* bright yellow */
+  #00ff00 41%,   /* neon green */
+  #00ffff 63%,   /* cyan */
+  #0000ff 90%,   /* pure blue */
+  #ff00ff 100%   /* magenta */
+);
+
+
+}
+
+#btn__red {
+	background-color: #ff0000;
+}
+
+#btn__green {
+	background-color: rgb(30, 255, 0)
+}
+
+#btn__yellow {
+	background-color: #ffff00;
+}
+
+#btn__blue {
+	background-color: #00ffff;
+}
+
+#btn__pink {
+	background-color: #ff00ff;
+}
+
+#btn__white {
+	background-color: white;
+}
+
+.margin__gap {
+	width: 10px;
+	height: 10px;
+}
+
+#btn__newcolor, #colorPickerBtn {
+	/* stroke: white;
+	stroke-width: 2px; */
+	color: white;
+	font-size: 1.5rem;
+	background-color: transparent;
+}
+
+#colorPickerBtn {
+	font-size: 1.2rem;
+}
+
+.divider {
+	background-color: rgb(172, 172, 172);
+	margin-top: 20px;
+	margin-bottom: 20px;
+	width: auto;
+	height: 1px;
+}
+
+@media (max-width: 140px) {
+  /* Styles here apply when the screen is 768px wide or narrower */
+  .button__container {
+	flex-direction:column;
+  }
+
+  .divider {
+	width: 32px;
+  }
+}
+
+@media(max-height: 140px) {
+	.everything__container {
+		flex-direction: row;
+	}
+
+	.button__container {
+		flex-direction: row;
+	}
+}
+

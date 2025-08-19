@@ -1,0 +1,105 @@
+<!doctype html>
+<!--
+/*************************************************************************
+* ADOBE CONFIDENTIAL
+* ___________________
+*
+* Copyright 2025 Duckys Media
+* All Rights Reserved.
+*
+* NOTICE: Duckys Media permits you to use this file in
+* accordance with the terms of the Duckys Media license agreement accompanying
+* it. If you have received this file from a source other than Duckys Media,
+* then your use, modification, or distribution of it requires the prior
+* written permission of Duckys Media. 
+**************************************************************************/
+-->
+<html>
+<title>Ducky's Text</title>
+<head>
+	<meta charset="utf-8">
+	<link id="ppstyle" href="css/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body onLoad="onLoaded()">
+	<!-- <a href="javascript:history.go(0)">RE</a> -->
+
+	<div class="license__lock" id="license__lock">
+		<div id="loading" class="loading-overlay">
+			<div class="spinner"></div>
+		</div>
+		<div class="license__screen">
+			<div class="image__row">
+				<img src="assets/duckyspfp.png" alt="" class="license__icon ducky__pfp">
+				<img src="assets/DM.svg" alt="" class="license__icon">
+			</div>
+			<div class="subtitle">Enter your license key below</div>
+			<div class="user__entry">
+				<input type="text" id="license__prompt">
+				<button class="enter__button" id="license__prompt__button">ENTER</button>
+			</div>
+		</div>
+		<img src="./assets/youtube.jpg" alt="" class="block__background">
+		<div class="black__background"></div>
+	</div>
+
+
+
+
+
+	<div class="everything__container" id="everything__container">
+
+		<div class="button__container" id="color__button__container">
+			<button class="effect__button" title="Auto Text" id="btn__effect__auto">
+				<img src="./assets/effectAuto.png" alt="">
+			</button>
+			<button class="color__button" title="Rainbow Text" id="btn__rainbow">🌈</button>
+			<button class="color__button" title="Red Text" id="btn__red"></button>
+			<button class="color__button" title="Green Text" id="btn__green"></button>
+			<button class="color__button" title="Yellow Text" id="btn__yellow"></button>
+			<button class="color__button" title="Blue Text" id="btn__blue"></button>
+			<button class="color__button" title="Pink Text" id="btn__pink"></button>
+			<button class="color__button" title="White Text" id="btn__white"></button>
+			<div class="margin__gap" id="color__button__gap"></div>
+			<button class="color__button" title="Add Color" id="btn__newcolor">+</button>
+			<button class="color__button" title="Custom Color" id="colorPickerBtn">🎨</button>
+
+			<input type="color" id="colorPicker" name="color" value="#ff0000">
+		</div>
+
+		<div class="divider"></div>
+
+		<div class="button__container">
+			<button class="effect__button" title="Blur Effect" id="btn__effect__blur">
+				<img src="./assets/effectBlur.png" alt="">
+			</button>
+			<button class="effect__button" title="Bounce Effect" id="btn__effect__bounce">
+				<img src="./assets/effectBounce.png" alt="">
+			</button>
+			<button class="effect__button" title="Zoom Effect" id="btn__effect__zoom">
+				<img src="./assets/effectZoom.png" alt="">
+			</button>
+			<button class="effect__button" title="Fade Effect" id="btn__effect__fade">
+				<img src="./assets/effectFade.png" alt="">
+			</button>
+			<button class="effect__button" title="Blink Effect" id="btn__effect__blink">
+				<img src="./assets/effectBlink.png" alt="">
+			</button>
+
+			<div class="divider"></div>
+
+
+			<button class="effect__button" title="Revert Changes" id="btn__effect__cancel">
+				<img src="./assets/effectCancel.png" alt="">
+			</button>
+		</div>
+
+	</div>
+
+	
+</body>
+	<script src="./lib/CSInterface.js"></script>
+	<script src="script.js"></script>
+	<script src="licensehandling.js"></script>
+</html>

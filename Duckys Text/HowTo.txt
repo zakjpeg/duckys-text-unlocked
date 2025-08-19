@@ -1,0 +1,19 @@
+X. How to explore components, properties, etc 
+    Use PropertyExporer extension in premiere pro,
+    search:
+        app.project.activeSequence.getSelection()[0].components[3].properties[9]
+
+1. How to change extension name
+    CSXS\Manifest.xml --> Go to <Menu>
+
+2. How to change plugin's markup
+    \index.html
+
+3. How to change plugin's style
+    \css\style.css
+
+4. How to script buttons
+    \script.js
+
+5. How to script ExtendScript code
+    \DuckysText.jsx
